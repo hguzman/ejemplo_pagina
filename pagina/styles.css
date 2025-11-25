@@ -1,0 +1,104 @@
+/* NAVBAR */
+.navbar {
+  width: 100%;
+  height: 70px;
+  background: #484747;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+.nav-logo {
+  font-size: 18px;
+  font-weight: bold;
+  line-height: 1.1;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav-extras img {
+  width: 24px;
+  margin-left: 10px;
+}
+
+/* SIDEBAR */
+.sidebar {
+  position: fixed;
+  top: 70px;
+  left: 0;
+  width: 220px;
+  height: 100vh;
+  background: #333;
+  color: white;
+  padding: 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar a {
+  color: white;
+  text-decoration: none;
+  display: block;
+  margin: 12px 0;
+}
+
+/* CONTENIDO PRINCIPAL */
+.contenido-principal {
+  margin-left: 260px;
+  margin-top: 120px;
+  padding-right: 40px;
+}
+
+/* TÍTULO */
+.titulo-arriba {
+  font-size: 32px;
+  font-weight: bold;
+  margin-left: 40px;
+}
+
+/* PÁRRAFO PRINCIPAL */
+.contenido-abajo {
+  font-size: 18px;
+  line-height: 1.5;
+  margin-left: 40px;
+  width: 70%;
+  text-align: justify;
+  margin-top: 10px;
+}
+
+/* IMAGEN MAC */
+.imagen-mac {
+  display: block;
+  width: 550px;
+  margin-left: 40px;
+  margin-top: 40px;
+  border-radius: 10px;
+}
+
+/* LOREM FIJO DERECHA */
+.lorem-derecha {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 260px;
+  text-align: justify;
+  font-size: 15px;
+  line-height: 1.4;
+  background: rgba(0,0,0,0.08);
+  padding: 12px;
+  border-radius: 10px;
+}
